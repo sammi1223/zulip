@@ -1,3 +1,6 @@
+> **[Topic handoff](./local-reports) · Added in the sammi1223 fork**  
+> Group Zulip channel messages by topic and filter for unread activity. Download [index.html](./local-reports/index.html) and open it locally to try the synthetic sample. [Tests](./local-reports/report.test.cjs) · [Upstream](https://github.com/zulip/zulip)
+
 # Zulip overview
 
 [Zulip](https://zulip.com) is an open-source organized team chat app with unique
